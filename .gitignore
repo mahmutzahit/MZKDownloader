@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+Tools/ffmpeg.exe
+MP3_Muzikler/
+MP4_Videolar/
+*.log
+Tools/*.exe
+yedek kodlar/
